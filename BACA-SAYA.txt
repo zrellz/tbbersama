@@ -1,0 +1,13 @@
+CARA MENJALANKAN (PowerShell, butuh PHP 8.2+ dan Composer)
+
+composer install
+copy .env.example .env
+php artisan key:generate
+New-Item database/database.sqlite -ItemType File
+php artisan migrate
+php artisan serve
+
+Buka http://127.0.0.1:8000
+
+Pesan form tersimpan di tabel support_messages (database/database.sqlite).
+Untuk kirim email, atur MAIL_MAILER=smtp, SUPPORT_EMAIL, dan pengaturan MAIL_* SMTP di .env.

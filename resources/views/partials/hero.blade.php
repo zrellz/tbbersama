@@ -1,0 +1,1 @@
+<div class="hero"><div><h1>Your supplier for mechanical &amp; electrical equipment</h1><p>We distribute pumps, motors and industrial equipment, with after-sales support from Sidoarjo, East Java.</p><a class="btn" href="#projects">See our projects</a></div><img src="{{ asset('img/img01.jpg') }}" alt="Industrial pumps installed on site"></div>
